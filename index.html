@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatherApp</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+      <div class="header-row">
+        <h1> Wather DashBord</h1>
+        <button id ="themeBtn">🌙</button>
+
+      </div>
+
+        <div class="top-bar">
+
+            <div id="dateTime">
+            </div>
+        </div>
+
+        <div class="search-box">
+             <span class="search-icon">🔍</span>
+            <input type="text" id="cityInput" placeholder="Enter City Name ">
+            <button id="searchBtn">
+                Search
+            </button>
+        </div>
+
+        <div id="loading"></div>
+        <div id="error"></div>
+
+        <h2 id="cityName"></h2>
+
+        <div class="dashbord-grid">
+            <div class="tile main-weather">
+                <img id="weatherIcon" alt="">
+                <div>
+                    <p id="temperature"></p>
+                    <p id="condition"></p>
+                </div>
+            </div>
+
+            <div class="tile">
+                <p class="tile-label">Wind Status</p>
+                <p id="windSpeed"></p>
+            </div>
+
+            <div class="tile">
+                <p class="tile-label">Humidity</p>
+                <p id="humidity"></p>
+            </div>
+
+            <div class="tile">
+                <p class="tile-label">Recent searches</p>
+                <ul id="historyList"></ul>
+            </div>
+        </div>
+       
+    </div>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
